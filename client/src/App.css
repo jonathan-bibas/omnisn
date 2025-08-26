@@ -1,8 +1,12 @@
+html, body {
+  background: #F8FAFC; /* Surface */
+  color: #111827; /* Text */
+}
 #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
-  text-align: center;
+  text-align: left;
 }
 
 .logo {
@@ -39,4 +43,177 @@
 
 .read-the-docs {
   color: #888;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.card {
+  border: 1px solid #E5E7EB; /* Border */
+  background: #FFFFFF; /* BG */
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  background: #FFFFFF; /* BG */
+  border: 1px solid #E5E7EB; /* Border */
+  color: #111827; /* Text */
+  border-radius: 8px;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #3B82F6; /* Primary */
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  background: #FFFFFF; /* clean header */
+  border: 1px solid #E5E7EB; /* Border */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.app-title {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #111827; /* Text */
+}
+.app-subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #111827; /* Text */
+  opacity: 0.7;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid #E5E7EB; /* Border */
+  background: #FFFFFF; /* BG */
+  color: #111827; /* Text */
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: #E5E7EB;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn-primary {
+  border-color: #3B82F6; /* Primary */
+  background: linear-gradient(180deg, #60A5FA, #3B82F6);
+  color: #FFFFFF;
+}
+.btn-accent {
+  border-color: #22D3EE; /* Accent */
+  background: linear-gradient(180deg, #67E8F9, #22D3EE);
+  color: #053040;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.tab {
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  color: #111827;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease, color 120ms ease, transform 120ms ease;
+}
+.tab:hover { transform: translateY(-1px); }
+.tab-active {
+  border-color: #3B82F6;
+  background: linear-gradient(180deg, #93C5FD, #60A5FA);
+  color: #0B2757;
+}
+.tab-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.accent-card {
+  border: 1px solid #93C5FD;
+  background: linear-gradient(180deg, #EFF6FF, #FFFFFF);
+}
+.accent-border { border-color: #3B82F6 !important; }
+.accent-text { color: #3B82F6 !important; }
+.accent-bg { background: #EFF6FF !important; }
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  border: 1px solid #E5E7EB; /* Border */
+}
+.badge-ok {
+  border-color: #16A34A; /* Success */
+  background: rgba(22,163,74,0.12);
+}
+.badge-warn {
+  border-color: #F59E0B; /* Warning */
+  background: rgba(245,158,11,0.12);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.action-bar {
+  position: sticky;
+  bottom: 0;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(6px);
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
 }

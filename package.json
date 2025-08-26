@@ -1,0 +1,12 @@
+{
+  "name": "omnisn",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm:server:dev\" \"npm:client:dev\"",
+    "server:dev": "cd server && npm run start:dev",
+    "client:dev": "cd client && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
